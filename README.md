@@ -27,7 +27,7 @@ Key Steps:
 	3.	Analysis —  filtered by event type, aggregated by state/year
 	4.	Visualization —  charted event counts over time, mapped geographic distribution
 Findings:
-This project is the first of several personal projects and a work in progress. It is a bit too early to report on findings/conclusions.  
+This project is the first of several personal projects and a work in progress. It is a bit too early to report on findings/conclusions. Future goals of the project are to allow user to turn on and off the different event types on the map, see total fatalities per state per event type, mouse over event track to display event data, etc. 
 
 About Me:
 I’m transitioning from a data control role into climate data science / GIS analysis, drawing on a B.S. in Atmospheric Science and hands-on experience with meteorological forecasting. This project is part of a broader portfolio focused on climate and catastrophe risk analysis. Stay Tuned to check out my future projects on GitHub.
